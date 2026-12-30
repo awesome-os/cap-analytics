@@ -1,0 +1,23 @@
+{
+  "name": "@awesome-os/cap-analytics",
+  "version": "0.1.0",
+  "description": "Zero-dependency, Apache-2.0, Matomo 6.x wire-compatible analytics capability backed by a 6-table node:sqlite WAL store.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/awesome-os/cap-analytics.git"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "exports": {
+    ".": "./src/analytics-core.mts",
+    "./sqlite": "./src/sqlite-store.mts",
+    "./server": "./src/server.mts",
+    "./tracker": "./src/tracker.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mts"
+  }
+}
